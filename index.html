@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Newsletter Archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📰 Custom Newsletter Archive</h1>
+
+    <div class="form-box">
+        <input type="text" id="subject" placeholder="Newsletter Subject">
+        <input type="text" id="category" placeholder="Category">
+        <textarea id="body" placeholder="Write newsletter content here..."></textarea>
+        <button id="saveBtn">Save Newsletter</button>
+    </div>
+
+    <div class="content">
+        <div class="sidebar">
+            <h2>📚 Newsletter History</h2>
+            <ul id="newsletterList"></ul>
+        </div>
+
+        <div class="reader">
+            <h2>📖 Reading Pane</h2>
+            <h3 id="readSubject">Select a newsletter</h3>
+            <p><strong>Category:</strong> <span id="readCategory">-</span></p>
+            <hr>
+            <p id="readBody">Newsletter content will appear here.</p>
+            <br>
+            <small id="readDate"></small>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
